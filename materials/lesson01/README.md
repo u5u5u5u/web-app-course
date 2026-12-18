@@ -25,7 +25,7 @@ ls
 
 ## 3　GitとGitHubをつなぐ（40〜65分）
 
-Gitは手元の変更履歴を管理します。GitHubはリポジトリを共有する場所です。ブラウザで招待を承認し、[講座のトップ](https://github.com/u5u5u5u/web-app-course) が開けることを確認します。
+Gitは手元の変更履歴を管理します。GitHubはリポジトリを共有する場所です。ログインせずに[講座のトップ](https://github.com/u5u5u5u/web-app-course) が開けることを確認します。
 
 ```bash
 git --version
@@ -40,9 +40,13 @@ git config --global user.name "自分の表示名"
 git config --global user.email "自分の非公開用メールアドレス"
 ```
 
+### アカウントを作る（スライド21 補足）
+
+登録済みならユーザー名を確認します。初めての人は [GitHubの登録ページ](https://github.com/signup) を開き、受信できるメールアドレス、パスワード、公開用のユーザー名を入力します。画面に従って本人確認とメール認証を済ませ、サインインします。登録や認証を待つ間は、下の「教材を取得」へ進めます。
+
 ### HTTPS認証（スライド22〜26）
 
-既存のHTTPS認証が使える人は「教材を取得」へ。今回はSSH鍵を作らず、HTTPSで接続します。
+ここでは後日のPushの準備をします。既存のHTTPS認証が使える人は「教材を取得」へ。今回はSSH鍵を作らず、HTTPSで接続します。
 
 1. Ubuntuで `gh --version` を実行。未導入なら [GitHub CLI公式のDebian手順](https://github.com/cli/cli/blob/trunk/docs/install_linux.md#debian) の最初のインストール用コードをまとめてUbuntuで実行し、再度バージョンを確認します。古い版で認証に失敗した場合も講師と公式版を確認します。
 2. `gh auth status` でアカウントを確認。未認証なら `gh auth login` を実行し、GitHub.com → HTTPS → Yes → Login with a web browser を選びます。
@@ -60,6 +64,8 @@ explorer.exe .
 ```
 
 最後の行はWSL用です。Macでは `open .`、Ubuntu単体ではファイルマネージャーを使います。materials・members・references が見えたら成功です。エディタでこの同じフォルダを開きます。
+
+**Clone後**に講師にユーザー名だけを個別に伝えます。Collaboratorの招待が届いたら、第3回のPushまでに承認します。再Cloneは不要です。コードとコミット履歴は公開されるので、第2回のCommit前に非公開用メールアドレスを確認しましょう。
 
 ## 4　自分のページを作る（65〜80分）
 
