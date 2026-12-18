@@ -1,2 +1,42 @@
-# web-app-course
-Webアプリ開発基礎講座｜タスク管理アプリで学ぶ HTML・CSS・JavaScript と Git
+# Webアプリ開発基礎講座
+
+全6回で、今日やることを追加・完了・削除・保存できるタスク管理アプリを作ります。最初の一歩は、自分で書いた見出しをブラウザに表示することです。
+
+**[第1回を始める](materials/lesson01/README.md)**　｜　[HTML演習](materials/lesson01/exercises/README.md)　｜　[困ったとき](references/README.md)
+
+## 教材を手元に置く
+
+GitHubの招待を承認してHTTPS認証を済ませたら、Ubuntuで初回のみ実行します。初めての人は第1回の手順を先に開いてください。
+
+```bash
+mkdir -p ~/projects
+cd ~/projects
+git clone https://github.com/u5u5u5u/web-app-course.git
+cd web-app-course
+ls
+```
+
+## 自分の作業場所
+
+講師から指定された番号を開き、task-manager に index.html を作ります。
+
+[01番](members/member01/task-manager/)　｜　[02番](members/member02/task-manager/)　｜　[03番](members/member03/task-manager/)　｜　[04番](members/member04/task-manager/)　｜　[05番](members/member05/task-manager/)　｜　[06番](members/member06/task-manager/)
+
+- 自分の番号だけを編集します。exercises は個別練習用です。教材と他の人のファイルは変更しません。
+- パスワード、認証コード、APIキー、個人情報は書き込みません。
+- 第1回は保存まで。第2回でCommit、第3回で講師の案内に沿ってPush・Pullします。強制Pushは使いません。
+
+## 講座の流れ
+
+| 回 | テーマ | できるようになること |
+| --- | --- | --- |
+| 1 | Web入門・環境構築 | HTMLを表示し、開発者ツールで調べる |
+| 2 | HTML・CSS | 入力欄と一覧を配置する |
+| 3 | JavaScript基礎 | タスクをデータとして扱う |
+| 4 | DOM・イベント | 追加・完了・削除を実装する |
+| 5 | データ保存 | 再読み込み後にタスクを復元する |
+| 6 | 総合演習 | 改善案を実装し、テストして共有する |
+
+## 講師用メモ
+
+開始前に参加者の招待承認と番号の割り当てを確認。配布用ZIPと回答用紙を準備します。導入5分、Webの仕組み10分、環境25分、Git25分、HTML15分、DevTools10分、予備5分、[振り返り](materials/lesson01/feedback.md)5分です。65分時点で認証が終わらなければZIPに切り替え、あとで個別に支援します。
