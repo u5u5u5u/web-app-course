@@ -4,7 +4,7 @@
 | --- | --- |
 | Ubuntuが見つからない | 講師に相談。先にWindows上で作業フォルダを作り、HTMLの実習へ進む |
 | gh が見つからない | [公式のDebian手順](https://github.com/cli/cli/blob/trunk/docs/install_linux.md#debian) をUbuntuで実行。sudoのパスワードは入力しても表示されない |
-| Repository not found | ブラウザで招待を承認し、講座ページが見えるか確認。gh auth status のアカウントと比較 |
+| Repository not found | ログインせずに講座ページが見えるか確認。gh auth status のアカウントと比較 |
 | destination path ... already exists | 再Cloneせず、既存フォルダを講師と確認。削除しない |
 | explorer.exe が使えない | Windowsのエクスプローラーから「Linux」→ Ubuntu → home → 自分のユーザー名 → projects と進む |
 | 文字が化ける・HTMLが文字のまま表示される | UTF-8で保存し、拡張子を表示して index.html.txt になっていないか確認 |
@@ -13,7 +13,7 @@
 
 ## Cloneが間に合わないとき
 
-講師から教材ZIPを受け取り、展開後に自分の番号で演習します。ZIPにはGit履歴がありません。認証が直ったら別の場所にCloneし、自分の index.html だけを正しい番号の作業場所に移します。
+講師から教材ZIPを受け取り、展開後に自分の番号で演習します。ZIPにはGit履歴がありません。通信が復旧したら別の場所にCloneし、自分の index.html だけを正しい番号の作業場所に移します。
 
 ## もっと知りたいとき
 
