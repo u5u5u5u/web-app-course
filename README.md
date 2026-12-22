@@ -4,6 +4,8 @@
 
 **[第1回を始める](materials/lesson01/README.md)**　｜　[HTML演習](materials/lesson01/exercises/README.md)　｜　[困ったとき](references/README.md)
 
+**[第2回を始める](materials/lesson02/README.md)**　｜　[第2回の配布ファイル](materials/lesson02/starter/)
+
 ## 教材を手元に置く
 
 公開教材のCloneにアカウント・ログイン・招待は不要です。Ubuntuで初回のみ実行します。初めての人は第1回の手順を先に開いてください。
@@ -31,7 +33,7 @@ ls
 | 回 | テーマ | できるようになること |
 | --- | --- | --- |
 | 1 | Web入門・環境構築 | HTMLを表示し、開発者ツールで調べる |
-| 2 | HTML・CSS | 入力欄と一覧を配置する |
+| 2 | [HTML・CSS](materials/lesson02/README.md) | 入力欄と一覧を配置する |
 | 3 | JavaScript基礎 | タスクをデータとして扱う |
 | 4 | DOM・イベント | 追加・完了・削除を実装する |
 | 5 | データ保存 | 再読み込み後にタスクを復元する |
