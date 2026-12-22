@@ -1,8 +1,9 @@
-第2回｜準備
-1. GitHubから個別にファイルを取得する。リポジトリ全体のZIPを使う場合は前回の作業フォルダの外に展開し、materials/lesson02/starter を開く。前回の自分の作業フォルダを開く。
-2. 前回の index.html のコピーを作業フォルダの外に保存する。
-3. style.css だけを自分の index.html と同じ場所にコピーする。同名ファイルがあれば上書きせず講師に相談する。
-4. index.html の <body> と </body> の間だけを body.txt の内容に置き換える。body タグ自体は残す。title の文字を「タスク管理」にする。
-5. 保存してブラウザで開く。最初はタイトル、カテゴリ、一覧の見出しだけが出ればOK。CSSは後で接続する。
-6. A〜CはHTMLのコメントの位置に記入する。Dは最初にhead内のstyleで試し、後でstyle.cssに移す。E・Fはstyle.cssのコメント位置に記入する。
-追加・削除・保存機能は後の回で実装する。
+第2回｜前回のフォルダで作業を続ける
+1. 前回の作業をリポジトリの外にバックアップする。フォルダ名はそのまま使う。
+2. Ubuntuで前回Cloneした web-app-course に移動し、git status -sb で main と自分の変更を確認する。
+3. git pull --no-rebase --ff-only origin main で更新する。すでに取り込んだ人は次へ。エラーが出たら講師に相談する。
+4. materials/lesson02/starter の style.css を自分の task-manager にコピーする。同名ファイルがある場合は上書きしない。
+5. body.txt の内容を自分の index.html の <body> と </body> の間に貼り付ける。title の文字を「タスク管理」に変更する。
+6. 保存し、タイトル・カテゴリ・一覧の見出しを確認する。配布元は編集しない。
+7. A〜CはHTMLに書く。Dはhead内のstyleで試してから自分のstyle.cssへ移す。E・Fも自分のstyle.cssに書く。
+8. 最後に materials/lesson02/README.md を開く。前回名前を変更した人は旧名と現在の名前の両方を指定して、自分の変更だけをCommitする。Pushは第3回。
