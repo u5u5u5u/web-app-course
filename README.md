@@ -22,7 +22,9 @@ ls
 
 講師から指定された番号を開き、task-manager に index.html を作ります。
 
-[01番](members/member01/task-manager/)　｜　[02番](members/member02/task-manager/)　｜　[03番](members/member03/task-manager/)　｜　[04番](members/member04/task-manager/)　｜　[05番](members/member05/task-manager/)　｜　[06番](members/member06/task-manager/)
+[01番](members/member01/task-manager/)　｜　[02番](members/member02/task-manager/)　｜　[03番](members/member03/task-manager/)　｜　[04番](members/member04/task-manager/)　｜　[05番](members/member05/task-manager/)
+
+[06番](members/member06/task-manager/)　｜　[07番](members/member07/task-manager/)　｜　[08番](members/member08/task-manager/)　｜　[09番](members/member09/task-manager/)　｜　[10番](members/member10/task-manager/)
 
 - 自分の番号だけを編集します。exercises は個別練習用です。教材と他の人のファイルは変更しません。
 - パスワード、認証コード、APIキー、個人情報は書き込みません。
