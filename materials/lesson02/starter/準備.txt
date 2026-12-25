@@ -1,5 +1,5 @@
 第2回｜前回のフォルダで作業を続ける
-冒頭は導入3分、Pullと準備10分。スライド5までを開始13分で進めます。
+冒頭は導入3分、Pullと準備10分。スライド6までを開始13分で進めます。
 1. 前回の作業をリポジトリの外にバックアップする。フォルダ名はそのまま使う。
 2. Ubuntuで前回Cloneした web-app-course に移動し、git status -sb で main と自分の変更を確認する。
 3. git pull --no-rebase --ff-only origin main で更新する。すでに取り込んだ人は次へ。Fast-forward または Already up to date. を確認し、ls materials/lesson02/starter で3ファイルを確認する。エラーが出たら講師に相談する。
@@ -10,4 +10,6 @@
 7. 保存し、タイトル・カテゴリ・一覧の見出しを確認する。配布元は編集しない。
 8. A〜CはHTMLに書く。Dはhead内のstyleで試してから自分のstyle.cssへ移す。E・Fも自分のstyle.cssに書く。
 9. 入力欄でEnterを押すと再読み込みで入力が消える場合がある。今回はマウスでカテゴリを選ぶ。送信処理は第4回で扱う。
-10. 最後に materials/lesson02/README.md を開く。前回名前を変更した人は① 旧名と② 現在の名前の両方を指定して、自分の変更だけをCommitする。Pushは第3回。
+10. materials/lesson02/README.md の手順4で変更内容を確認。手順5は全員が行う。git branch --show-current で main を確認する。
+11. スライド35で git switch -c member01 を実行（01番の例。最初の割り当て番号に変更）。git branch --show-current で自分の番号を確認する。すでに自分のブランチなら作成不要。エラー時は講師に相談する。
+12. 手順6・7で自分の変更だけを選ぶ。前回名前を変えた人は旧名と現在名の両方を指定。自分のブランチでCommitし、ブランチ名・履歴・残りの変更を確認する。Pushは第3回。
